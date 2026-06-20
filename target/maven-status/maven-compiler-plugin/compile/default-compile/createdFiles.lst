@@ -1,0 +1,13 @@
+com\mycompany\web\AddClubServlet.class
+com\mycompany\web\AddEventServlet.class
+com\mycompany\web\LogoutServlet.class
+com\mycompany\web\LoginDAO.class
+com\mycompany\web\RegisterServlet.class
+com\mycompany\web\EventServlet.class
+com\mycompany\webapplication\JakartaRestConfiguration.class
+com\mycompany\web\ViewRegistrationsServlet.class
+com\mycompany\webapplication\resources\JakartaEE10Resource.class
+com\mycompany\web\LoginServlet.class
+com\mycompany\web\RegisterEventServlet.class
+com\mycompany\web\MyEventsServlet.class
+com\mycompany\web\ClubServlet.class
